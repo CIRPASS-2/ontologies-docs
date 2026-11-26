@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/eudpp/P_DPP","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/eudpp/P_DPP","name":"The Product and DPP module of an EU regulatory compliant Digital Product Passport Core Ontology (EU DPP CO) proposed by the CIRPASS-2 European project.", "headline":"Document describing the ontology https://w3id.org/eudpp/P_DPP", "dateReleased":"2026-10-30", "dateCreated":"2025-01-29", "version":"2.3.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Hele-Mai Haav (up until version 1.7.1 incl.), further maintained by contributors."}], "contributor":[{"@type":"Person","name":"Riina Maigre"},{"@type":"Person","name":"Tarmo Robal"},{"@type":"Person","name":"Theodor Chirvasuta"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/eudpp/P_DPP","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/eudpp/P_DPP","name":"The Product and DPP module of an EU regulatory compliant Digital Product Passport Core Ontology (EU DPP CO) proposed by the CIRPASS-2 European project.", "headline":"Document describing the ontology https://w3id.org/eudpp/P_DPP", "dateReleased":"2026-10-30", "dateCreated":"2025-01-29", "version":"2.4.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Hele-Mai Haav (up until version 1.7.1 incl.), further maintained by contributors."}], "contributor":[{"@type":"Person","name":"Riina Maigre"},{"@type":"Person","name":"Tarmo Robal"},{"@type":"Person","name":"Theodor Chirvasuta"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -73,7 +73,7 @@ $(function(){
 
 <dl>
 <dt>Revision:</dt>
-<dd>2.3.0</dd>
+<dd>2.4.0</dd>
 <dt>Issued on:</dt>
 <dd>2026-10-30</dd>
 <dt>Authors:</dt>
@@ -261,6 +261,9 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#commodityCode" title="https://w3id.org/eudpp#commodityCode">commodity code</a>
+   </li>
+   <li>
+      <a href="#contentSpecificationIds" title="https://w3id.org/eudpp#contentSpecificationIds">content specification identifiers</a>
    </li>
    <li>
       <a href="#contentType" title="https://w3id.org/eudpp#contentType">content type</a>
@@ -561,7 +564,7 @@ This section provides details for each class and property defined by EU DPP CO P
     is in domain of
    </dt>
    <dd>
-    <a href="#dppUrl" title="https://w3id.org/eudpp#dppUrl">DPP URL</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppBackupUrl" title="https://w3id.org/eudpp#dppBackupUrl">DPP backup URL</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppSchemaVersion" title="https://w3id.org/eudpp#dppSchemaVersion">DPP schema version</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppStatus" title="https://w3id.org/eudpp#dppStatus">DPP status</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#appliesToProduct" title="https://w3id.org/eudpp#appliesToProduct">applies to product</a> <sup class="type-op" title="object property">op</sup>, <a href="#granularity" title="https://w3id.org/eudpp#granularity">granularity</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasNextDPP" title="https://w3id.org/eudpp#hasNextDPP">has next DPP</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasPreviousDPP" title="https://w3id.org/eudpp#hasPreviousDPP">has previous DPP</a> <sup class="type-op" title="object property">op</sup>, <a href="#lastUpdate" title="https://w3id.org/eudpp#lastUpdate">last update</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#linkToPreviousDPP" title="https://w3id.org/eudpp#linkToPreviousDPP">link to previous DPP</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#validFrom" title="https://w3id.org/eudpp#validFrom">valid from</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#validUntil" title="https://w3id.org/eudpp#validUntil">valid until</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#dppUrl" title="https://w3id.org/eudpp#dppUrl">DPP URL</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppBackupUrl" title="https://w3id.org/eudpp#dppBackupUrl">DPP backup URL</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppSchemaVersion" title="https://w3id.org/eudpp#dppSchemaVersion">DPP schema version</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#dppStatus" title="https://w3id.org/eudpp#dppStatus">DPP status</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#appliesToProduct" title="https://w3id.org/eudpp#appliesToProduct">applies to product</a> <sup class="type-op" title="object property">op</sup>, <a href="#contentSpecificationIds" title="https://w3id.org/eudpp#contentSpecificationIds">content specification identifiers</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#granularity" title="https://w3id.org/eudpp#granularity">granularity</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasNextDPP" title="https://w3id.org/eudpp#hasNextDPP">has next DPP</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasPreviousDPP" title="https://w3id.org/eudpp#hasPreviousDPP">has previous DPP</a> <sup class="type-op" title="object property">op</sup>, <a href="#lastUpdate" title="https://w3id.org/eudpp#lastUpdate">last update</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#linkToPreviousDPP" title="https://w3id.org/eudpp#linkToPreviousDPP">link to previous DPP</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#validFrom" title="https://w3id.org/eudpp#validFrom">valid from</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#validUntil" title="https://w3id.org/eudpp#validUntil">valid until</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
@@ -1514,6 +1517,7 @@ This section provides details for each class and property defined by EU DPP CO P
   <li><a href="#codeSet" title="https://w3id.org/eudpp#codeSet">classification code set</a></li>
   <li><a href="#codeValue" title="https://w3id.org/eudpp#codeValue">classification code value</a></li>
   <li><a href="#commodityCode" title="https://w3id.org/eudpp#commodityCode">commodity code</a></li>
+  <li><a href="#contentSpecificationIds" title="https://w3id.org/eudpp#contentSpecificationIds">content specification identifiers</a></li>
   <li><a href="#contentType" title="https://w3id.org/eudpp#contentType">content type</a></li>
   <li><a href="#countryOfOrigin" title="https://w3id.org/eudpp#countryOfOrigin">country of origin</a></li>
   <li><a href="#description" title="https://w3id.org/eudpp#description">description</a></li>
@@ -1605,6 +1609,29 @@ This section provides details for each class and property defined by EU DPP CO P
     </dt>
     <dd>
      <a href="#Product" title="https://w3id.org/eudpp#Product">Product</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://w3id.org/eudpp#contentSpecificationIds"><span id="contentSpecificationIds"></span>
+  <h3>content specification identifiers<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/eudpp#contentSpecificationIds</p>
+  <div class="comment">
+   <span class="markdown">Identifiers of content specifications, schemas or data models that govern the structure of the DPP instance content.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#DPP" title="https://w3id.org/eudpp#DPP">Digital Product Passport (DPP)</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
