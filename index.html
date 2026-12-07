@@ -76,6 +76,12 @@
         publisher: "Official Journal of the European Union",
         date: "2023",
       },
+      "DPP-REGISTRY-ARTIFACTS": {
+        title: "DPP Registry – Semantic Data Artifacts",
+        href: "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+        publisher: "European Commission",
+        date: "2026",
+      },
       "CO-REQUIREMENTS": {
         title: "Ontology Requirements Specification for an EU DPP Core Ontology Proposal",
         authors: ["Riina Maigre", "Hele-Mai Haav", "Tarmo Robal", "Marc-Andree Wolf", "Fatima Danash"],
@@ -501,13 +507,18 @@
     <h3>Battery</h3>
     <p>
       The battery ontology covers the battery passport of Regulation (EU) 2023/1542 [[EU-BATTERIES]] (Article 77). Its
-      attributes come from the regulation and from the BatteryPass-Ready data attribute long list, both cited as sources
-      in the term annotations.
+      attributes come from the regulation, from the BatteryPass-Ready data attribute long list and from the semantic data
+      artifacts of the Commission's DPP Registry [[DPP-REGISTRY-ARTIFACTS]], all cited as sources in the term annotations.
     </p>
     <p>
-      It is split into ten modules (<a href="#tab-battery"></a>): an umbrella module that declares the battery class,
-      three thematic modules, and six controlled vocabularies in SKOS [[SKOS-REFERENCE]]. The vocabularies have their
-      own modules because regulatory value lists change more often than the schema, so each can be versioned on its own.
+      The reference documentation for the full battery ontology is available here:
+      <a href="Battery/battery-ontology-complete/index-en.html"><em>Battery, complete ontology</em></a>.
+    </p>
+    <p>
+      For reasons of ontology engineering, its design is split into ten modules (<a href="#tab-battery"></a>): an umbrella
+      module that declares the battery class, three thematic modules, and six controlled vocabularies in SKOS
+      [[SKOS-REFERENCE]]. The vocabularies have their own modules because regulatory value lists change more often than
+      the schema, so each can be versioned on its own.
     </p>
     <p>
       The battery ontology declares no cardinality and no access rule. Which attributes are mandatory for each battery
@@ -530,10 +541,6 @@
         <tr><td><a href="Battery/battery-metals/index-en.html">Metals</a></td><td><code>batmet</code></td><td>Vocabulary: cobalt, lead, lithium and nickel, whose recycled content is declared.</td></tr>
       </tbody>
     </table>
-    <p>
-      For reading convenience, the reference documentation also has a page merging all battery files,
-      <a href="Battery/battery-ontology-complete/index-en.html"><em>Battery, complete vocabulary</em></a>.
-    </p>
   </section>
 
   <section id="tyre">
@@ -664,7 +671,7 @@
       <tr><td><a href="CORE/connector/index-en.html">CONNECTOR module</a></td><td>Object properties between the modules.</td></tr>
       <tr class="group"><th colspan="2">Battery</th></tr>
       <tr><td><a href="Battery/battery-ontology/index-en.html">Battery ontology</a></td><td>Umbrella module: the battery class, status, warranty and document links.</td></tr>
-      <tr><td><a href="Battery/battery-ontology-complete/index-en.html">Battery, complete vocabulary</a></td><td>All battery files merged into one page, for reading only.</td></tr>
+      <tr><td><a href="Battery/battery-ontology-complete/index-en.html">Battery, complete ontology</a></td><td>All battery files merged into one page, for reading only.</td></tr>
       <tr><td><a href="Battery/battery-performance/index-en.html">Battery performance</a></td><td>Performance, durability and dated battery state records.</td></tr>
       <tr><td><a href="Battery/battery-materials/index-en.html">Battery materials</a></td><td>Battery chemistry and location of materials in the battery.</td></tr>
       <tr><td><a href="Battery/battery-labeling/index-en.html">Battery labeling</a></td><td>Labels and symbols.</td></tr>
